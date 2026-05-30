@@ -10,6 +10,8 @@ Les fichiers de logs utilisés sont :
 
 * `/var/log/apache2/access.log`
 * `/var/log/apache2/error.log`
+* 
+![https://github.com/Shaukau/LesLog/blob/main/Capture%20d'%C3%A9cran%202026-05-30%20102532.png](https://github.com/Shaukau/LesLog/blob/main/Capture%20d'%C3%A9cran%202026-05-30%20102532.png)
 
 ## Génération de trafic
 
